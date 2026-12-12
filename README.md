@@ -2,7 +2,6 @@
 
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 A science fair project that controls traffic lights using **real-time vehicle
 counts** instead of fixed timers. IR sensors count the vehicles waiting on each
@@ -29,7 +28,6 @@ lane, and an Arduino gives the busiest lane a longer green light.
 - [Limitations](#limitations)
 - [Future improvements](#future-improvements)
 - [Project details](#project-details)
-- [License](#license)
 
 ---
 
@@ -103,7 +101,6 @@ More detail and troubleshooting: [docs/wiring.md](docs/wiring.md).
 ```
 smart-traffic-light/
 ├── README.md
-├── LICENSE
 ├── .gitignore
 ├── src/
 │   └── smart_traffic_light/
@@ -245,7 +242,3 @@ Lane 3 had the most vehicles (8) when the second cycle was chosen, so it receive
 | **Year** | <Year> |
 | **Author** | <Your Name> |
 | **School** | <Your School> |
-
-## License
-
-This project is released under the [MIT License](LICENSE).
