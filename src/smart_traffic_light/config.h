@@ -27,7 +27,7 @@ const int SENSOR_PINS[NUM_LANES] = {A0, A1, A2, A3};
 
 // ---------------- TIMING SETTINGS (milliseconds) ----------------
 // Shorten these for a quick demo, lengthen them for a realistic model.
-const unsigned long MIN_GREEN        = 5000;   // least green time for any lane
+const unsigned long MIN_GREEN        = 1000;   // least green time for any lane
 const unsigned long MAX_GREEN        = 20000;  // most green time for any lane
 const unsigned long TIME_PER_VEHICLE = 2000;   // extra green time per waiting vehicle
 const unsigned long YELLOW_TIME      = 2000;   // yellow light duration
