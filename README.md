@@ -92,6 +92,7 @@ flowchart LR
 |---|---|
 | **Project title** | Density-Based Smart Traffic Light System |
 | **Event** | Avishkaar Makeathon Science Fair|
-| **Year** | <2025> |
-| **Author** | <Samarth Goyal, Tanush Bansal> |
-| **School** | <K.R. Mangalam World School> |
+| **Year** | 2025 |
+| **Author** | Samarth Goyal, Tanush Bansal |
+| **School** | K.R. Mangalam World School |
+| **Mentor** | Ms. Anshika Sharma, Mr. Rohit |
