@@ -3,7 +3,7 @@
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-blue)
 
-A science fair project that controls traffic lights using **real-time vehicle
+This project was presented at the science fair project "Avishkaar Makeathon 2025". It's based on the idea to controls traffic lights using **real-time vehicle
 counts** instead of fixed timers. IR sensors count the vehicles waiting on each
 lane, and an Arduino gives the busiest lane a longer green light.
 
@@ -33,8 +33,6 @@ lane, and an Arduino gives the busiest lane a longer green light.
 - **Anti-starvation rule**: a lane that waits too long gets priority
 - **Yellow phase and all-red safety gap** between lanes
 - Keeps counting vehicles during green and yellow phases (no missed vehicles)
-- Live status printed to the Serial Monitor for debugging and demos
-- All pins and timings in one file (`config.h`), easy to change
 - Separate test sketches for LEDs and sensors
 
 ## How it works
@@ -60,9 +58,6 @@ flowchart LR
     D --> A
 ```
 
-For the full explanation with a flowchart and worked examples, read
-[docs/how-it-works.md](docs/how-it-works.md).
-
 ## Hardware required
 
 | Component | Quantity |
@@ -71,18 +66,6 @@ For the full explanation with a flowchart and worked examples, read
 | IR obstacle sensor module (e.g. FC-51) | 4 |
 | Breadboard and jumper wires | as needed |
 | USB cable | 1 |
-
-## Testing your build
-
-Upload these sketches **before** the main program to check your wiring.
-
-| Sketch | What it does |
-|---|---|
-| `tests/led_test` | Lights every LED in turn (Red, Yellow, Green for each lane) |
-| `tests/sensor_test` | Prints BLOCKED or clear for each sensor in the Serial Monitor |
-
-If something does not work, see the troubleshooting table in [docs/wiring.md](docs/wiring.md).
-
 
 
 ## Limitations
@@ -108,7 +91,7 @@ If something does not work, see the troubleshooting table in [docs/wiring.md](do
 | | |
 |---|---|
 | **Project title** | Density-Based Smart Traffic Light System |
-| **Event** | <Science fair name> |
-| **Year** | <Year> |
-| **Author** | <Your Name> |
-| **School** | <Your School> |
+| **Event** | Avishkaar Makeathon Science Fair|
+| **Year** | <2025> |
+| **Author** | <Samarth Goyal, Tanush Bansal> |
+| **School** | <K.R. Mangalam World School> |
