@@ -75,72 +75,8 @@ For the full explanation with a flowchart and worked examples, read
 |---|---|
 | Arduino Uno (or compatible 5V board) | 1 |
 | IR obstacle sensor module (e.g. FC-51) | 4 |
-| Red LED | 4 |
-| Yellow LED | 4 |
-| Green LED | 4 |
-| 220 ohm resistor | 12 |
 | Breadboard and jumper wires | as needed |
 | USB cable | 1 |
-
-## Pin connections
-
-| Lane | Direction | Red | Yellow | Green | IR sensor |
-|---|---|---|---|---|---|
-| 1 | North | D2 | D3 | D4 | A0 |
-| 2 | East | D5 | D6 | D7 | A1 |
-| 3 | South | D8 | D9 | D10 | A2 |
-| 4 | West | D11 | D12 | D13 | A3 |
-
-Each sensor: `VCC` to 5V, `GND` to GND, `OUT` to its analog pin.
-Each LED: Arduino pin, then 220 ohm resistor, then LED long leg, and the short leg to GND.
-
-More detail and troubleshooting: [docs/wiring.md](docs/wiring.md).
-
-## Repository structure
-
-```
-smart-traffic-light/
-├── README.md
-├── .gitignore
-├── src/
-│   └── smart_traffic_light/
-│       ├── smart_traffic_light.ino   # main program
-│       └── config.h                  # pins and timing settings
-├── tests/
-│   ├── led_test/
-│   │   └── led_test.ino              # check LED wiring
-│   └── sensor_test/
-│       └── sensor_test.ino           # check IR sensors
-└── docs/
-    ├── how-it-works.md               # logic explained step by step
-    ├── wiring.md                     # wiring guide and troubleshooting
-    └── images/                       # add photos and circuit diagrams here
-```
-
-> The Arduino IDE needs the sketch folder to have the same name as the `.ino`
-> file, which is why each sketch sits in its own folder.
-
-## Getting started
-
-### Option 1: Arduino IDE
-
-1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
-2. Clone or download this repository:
-   ```bash
-   git clone https://github.com/<your-username>/smart-traffic-light.git
-   ```
-3. Open `src/smart_traffic_light/smart_traffic_light.ino` (it will open `config.h` as a second tab).
-4. Select **Tools > Board > Arduino Uno** and choose the correct **Port**.
-5. Click **Upload**.
-6. Open **Tools > Serial Monitor** and set it to **9600 baud** to watch the system work.
-
-### Option 2: Arduino CLI
-
-```bash
-arduino-cli core install arduino:avr
-arduino-cli compile --fqbn arduino:avr:uno src/smart_traffic_light
-arduino-cli upload -p <your-port> --fqbn arduino:avr:uno src/smart_traffic_light
-```
 
 ## Testing your build
 
@@ -153,67 +89,7 @@ Upload these sketches **before** the main program to check your wiring.
 
 If something does not work, see the troubleshooting table in [docs/wiring.md](docs/wiring.md).
 
-## Configuration
 
-All settings are in [`src/smart_traffic_light/config.h`](src/smart_traffic_light/config.h).
-
-| Setting | Default | Meaning |
-|---|---|---|
-| `NUM_LANES` | 4 | Number of lanes |
-| `MIN_GREEN` | 5000 ms | Shortest green time |
-| `MAX_GREEN` | 20000 ms | Longest green time |
-| `TIME_PER_VEHICLE` | 2000 ms | Extra green time for each waiting vehicle |
-| `YELLOW_TIME` | 2000 ms | Yellow light duration |
-| `ALL_RED_TIME` | 1000 ms | Safety gap with all lanes red |
-| `MAX_WAIT` | 60000 ms | A lane waiting longer than this gets priority |
-
-For a faster demo, try `MIN_GREEN = 3000` and `TIME_PER_VEHICLE = 1000`.
-
-## Example Serial Monitor output
-
-Example output from a simulated run with different traffic on each lane:
-
-```
-Smart Traffic Light System Starting...
-Vehicle detected on Lane 3  | Count = 1
-----------------------------------
-Lane 3 GREEN for 7 sec  (vehicles waiting: 1)
-Vehicle detected on Lane 1  | Count = 1
-Vehicle detected on Lane 2  | Count = 1
-Vehicle detected on Lane 1  | Count = 2
-Vehicle detected on Lane 1  | Count = 3
-Vehicle detected on Lane 1  | Count = 4
-Vehicle detected on Lane 1  | Count = 5
-Vehicle detected on Lane 1  | Count = 6
-Waiting -> L1: 6   L2: 1   L3: 0   L4: 0   
-----------------------------------
-Lane 1 GREEN for 17 sec  (vehicles waiting: 6)
-Vehicle detected on Lane 3  | Count = 1
-Vehicle detected on Lane 3  | Count = 2
-Vehicle detected on Lane 3  | Count = 3
-Vehicle detected on Lane 3  | Count = 4
-Vehicle detected on Lane 3  | Count = 5
-Vehicle detected on Lane 2  | Count = 2
-Vehicle detected on Lane 4  | Count = 1
-Vehicle detected on Lane 2  | Count = 3
-Vehicle detected on Lane 3  | Count = 6
-Vehicle detected on Lane 2  | Count = 4
-Vehicle detected on Lane 2  | Count = 5
-Vehicle detected on Lane 3  | Count = 7
-Vehicle detected on Lane 3  | Count = 8
-Vehicle detected on Lane 2  | Count = 6
-Vehicle detected on Lane 2  | Count = 7
-Waiting -> L1: 0   L2: 7   L3: 8   L4: 1   
-----------------------------------
-Lane 3 GREEN for 20 sec  (vehicles waiting: 8)
-```
-
-Lane 3 had the most vehicles (8) when the second cycle was chosen, so it received the maximum green time of 20 seconds.
-
-## Trying it without hardware
-
-- **Push buttons:** the sensor pins use `INPUT_PULLUP` and treat LOW as a detected vehicle, so a push button connected between a sensor pin and GND behaves like a vehicle passing.
-- **Simulator:** the sketch can be run in an online Arduino simulator such as [Wokwi](https://wokwi.com). Use an Arduino Uno, 12 LEDs, and 4 push buttons on A0 to A3 wired to GND.
 
 ## Limitations
 
