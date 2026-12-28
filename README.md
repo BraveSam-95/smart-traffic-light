@@ -22,6 +22,7 @@ lane, and an Arduino gives the busiest lane a longer green light.
 - [Limitations](#limitations)
 - [Future improvements](#future-improvements)
 - [Project details](#project-details)
+- [Exhibition and Project Showcase](#exhibition-and-project-showcase)
 
 ---
 
@@ -96,3 +97,11 @@ flowchart LR
 | **Author** | Samarth Goyal, Tanush Bansal |
 | **School** | K.R. Mangalam World School |
 | **Mentor** | Ms. Anshika Sharma, Mr. Rohit |
+
+## Exhibition and Project Showcase
+The project was presented at science and innovation exhibitions, providing an opportunity to demonstrate its working mechanism, explain its underlying technology, and discuss its potential applications in improving urban traffic management.
+![Avishkaar Science Fair](images/Avishkaar-ScienceFair-1.jpeg)
+![Avishkaar Science Fair](images/Avishkaar-ScienceFair-2.jpeg)
+![Avishkaar Science Fair](images/Avishkaar-ScienceFair-3.jpeg)
+![Avishkaar Science Fair](images/Avishkaar-ScienceFair-4.jpeg)
+![Avishkaar Science Fair](images/Avishkaar-ScienceFair-5.jpeg)
