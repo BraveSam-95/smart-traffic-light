@@ -107,5 +107,5 @@ The project was presented at science and innovation exhibitions, providing an op
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-4.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-5.jpeg)
 
-## Exhibition and Project Showcase
+## Project Demonstration
 ![Avishkaar Science Fair](images/project-demo.mp4)
