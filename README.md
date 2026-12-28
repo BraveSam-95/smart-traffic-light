@@ -23,6 +23,7 @@ lane, and an Arduino gives the busiest lane a longer green light.
 - [Future improvements](#future-improvements)
 - [Project details](#project-details)
 - [Exhibition and Project Showcase](#exhibition-and-project-showcase)
+- [Project Demonstration](#project-demonstration)
 
 ---
 
@@ -105,3 +106,6 @@ The project was presented at science and innovation exhibitions, providing an op
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-3.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-4.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-5.jpeg)
+
+## Exhibition and Project Showcase
+![Avishkaar Science Fair](images/project-demo.mp4)
