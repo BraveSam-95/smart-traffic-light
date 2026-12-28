@@ -102,6 +102,8 @@ flowchart LR
 
 ## Exhibition and Project Showcase
 The project was presented at science and innovation exhibitions, providing an opportunity to demonstrate its working mechanism, explain its underlying technology, and discuss its potential applications in improving urban traffic management.
+
+
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-1.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-2.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-3.jpeg)
