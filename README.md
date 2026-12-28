@@ -99,6 +99,7 @@ flowchart LR
 | **School** | K.R. Mangalam World School |
 | **Mentor** | Ms. Anshika Sharma, Mr. Rohit |
 
+
 ## Exhibition and Project Showcase
 The project was presented at science and innovation exhibitions, providing an opportunity to demonstrate its working mechanism, explain its underlying technology, and discuss its potential applications in improving urban traffic management.
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-1.jpeg)
@@ -106,6 +107,3 @@ The project was presented at science and innovation exhibitions, providing an op
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-3.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-4.jpeg)
 ![Avishkaar Science Fair](images/Avishkaar-ScienceFair-5.jpeg)
-
-## Project Demonstration
-![Avishkaar Science Fair](images/project-demo.mp4)
